@@ -1,4 +1,3 @@
-```md
 # Pageable / PageRequest / Page  
 ― 読み上げ用・説明スクリプト ―
 
