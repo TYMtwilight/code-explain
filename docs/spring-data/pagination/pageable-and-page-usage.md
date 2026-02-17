@@ -213,5 +213,3 @@ Spring Dataのページングはかなりクリアになります。
 
 以上が、Pageable / PageRequest / Page の説明です。
 
-```
-```
